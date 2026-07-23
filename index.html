@@ -1,10 +1,72 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-    <title>Test</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Australian Citizenship Flashcards</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f7fb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+.card{
+    width:340px;
+    min-height:220px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    padding:30px;
+    text-align:center;
+}
+.word{
+    font-size:32px;
+    font-weight:bold;
+    color:#1565c0;
+}
+.meaning{
+    margin-top:20px;
+    font-size:24px;
+    display:none;
+}
+button{
+    margin-top:25px;
+    padding:12px 22px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#1565c0;
+    color:white;
+}
+</style>
+
 </head>
+
 <body>
-    <h1>Xin chào mẹ ❤️</h1>
-    <p>Nếu nhìn thấy dòng này thì website đã chạy.</p>
+
+<div class="card">
+<div class="word">Ceremony</div>
+
+<div class="meaning">
+Buổi lễ<br><br>
+(xe-rờ-mơ-ni)
+</div>
+
+<button onclick="flip()">Lật thẻ</button>
+
+</div>
+
+<script>
+function flip(){
+let m=document.querySelector(".meaning");
+m.style.display=(m.style.display=="block")?"none":"block";
+}
+</script>
+
 </body>
 </html>
